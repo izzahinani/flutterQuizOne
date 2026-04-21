@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.rubric-cell {
+  border: 1px solid #e2e8f0;
+  padding: 12px;
+  font-size: 0.75rem;
+}
+
+.achieved {
+  background-color: #dcfce7;
+  border: 2px solid #22c55e;
+  position: relative;
+}
+
+.achieved::after {
+  content: '✓';
+  position: absolute;
+  top: 2px;
+  right: 4px;
+  color: #16a34a;
+  font-weight: bold;
+}

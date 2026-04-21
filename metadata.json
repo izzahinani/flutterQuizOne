@@ -1,0 +1,6 @@
+{
+  "name": "FlutterQuizOne",
+  "description": "An automatic feedback generator for Flutter quizzes, comparing student answers against a rubric with AI-powered analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
